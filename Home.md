@@ -1,5 +1,6 @@
 # About
 
+
 This is meant to be a very small scale web based Pathfinder character
 sheet manager.  Install it onto your own web server and give your players
 the player username and password, and keep the game master username and
@@ -24,6 +25,15 @@ or mechanics like PCGen or other character generator software.
 
 For the best results use Google Chrome with Javascript enabled.
 
+# Screenshots
+
+![Character Info](http://i.imgur.com/Ae4Dx9y.jpg)
+![Spell List and Notes](http://i.imgur.com/5ASSEw3.jpg)
+![Health Armor Saves Etc](http://i.imgur.com/T4UkwSN.jpg)
+![Compact View](http://i.imgur.com/eZHCMEu.jpg)
+![Game Master View](http://i.imgur.com/28koRBq.jpg)
+![Game Master Compact View](http://i.imgur.com/0lVke0K.jpg)
+
 # Setup
 
 1. Set up your config.php variables.
@@ -43,6 +53,6 @@ For the best results use Google Chrome with Javascript enabled.
 
 # Resources
 
-Milligram: https://milligram.github.io/
-jQuery: https://jquery.com/
-Tags: http://xoxco.com/projects/code/tagsinput/
+* Milligram: https://milligram.github.io/
+* jQuery: https://jquery.com/
+* Tags: http://xoxco.com/projects/code/tagsinput/
