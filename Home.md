@@ -1,6 +1,5 @@
 # About
 
-
 This is meant to be a very small scale web based Pathfinder character
 sheet manager.  Install it onto your own web server and give your players
 the player username and password, and keep the game master username and
@@ -28,11 +27,22 @@ For the best results use Google Chrome with Javascript enabled.
 # Screenshots
 
 ![Character Info](http://i.imgur.com/Ae4Dx9y.jpg)
-![Spell List and Notes](http://i.imgur.com/5ASSEw3.jpg)
+_Character Sheet_
+
 ![Health Armor Saves Etc](http://i.imgur.com/T4UkwSN.jpg)
+_Health Armor Saves and More_
+
+![Spell List and Notes](http://i.imgur.com/5ASSEw3.jpg)
+_Spell List and Notes_
+
 ![Compact View](http://i.imgur.com/eZHCMEu.jpg)
+_Super Compact View_
+
 ![Game Master View](http://i.imgur.com/28koRBq.jpg)
+_Game Master List View_
+
 ![Game Master Compact View](http://i.imgur.com/0lVke0K.jpg)
+_Game Master Compact View_
 
 # Setup
 
