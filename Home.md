@@ -3,16 +3,16 @@
 ![](http://i.imgur.com/wCkRkAT.jpg#)
 User view when logged in.  Shows your recently edited character sheets using local storage.  Sheets can also be found via their edit or view urls.
 
-![](http://imgur.com/RwjbeiW.jpg)
+![](http://imgur.com/RwjbeiW.jpg#)
 Character details and ability scores with point buy calculator.
 
-![](http://imgur.com/liiDVEO.jpg)
+![](http://imgur.com/liiDVEO.jpg#)
 Character classes, skills table, feats, and special abilities.
 
-![](http://imgur.com/5EfXyfE.jpg)
+![](http://imgur.com/5EfXyfE.jpg#)
 Health, armor, saves, and resistance trackers.
 
-![](http://imgur.com/yc4QUTj.jpg)
+![](http://imgur.com/yc4QUTj.jpg#)
 Weapons, attacks, combat maneuvers, initiative, movement, experience and pool point trackers.
 
 ![](http://imgur.com/uAPW8UH.jpg)
