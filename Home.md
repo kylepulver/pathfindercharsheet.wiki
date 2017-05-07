@@ -1,68 +1,41 @@
-# About
-
-This is meant to be a very small scale web based Pathfinder character
-sheet manager.  Install it onto your own web server and give your players
-the player username and password, and keep the game master username and
-password to yourself (if you want.)
-
-This will *not* keep track of which sheets have been created by who.  It will
-keep a recent history of sheets edited per computer using local storage.
-
-When a sheet is created the person that created it will recieve an edit url for
-the sheet. This edit url can be used by anyone logged in to edit the sheet.
-
-If you want to share a sheet for viewing only then use the public url provided
-by the character sheet.  This will give anyone access to reading the sheet.
-You do not have to be logged in to view a sheet.
-
-The game master login provides a list of all character sheets in the database.
-The game master can edit, view, or delete any sheet that exists.  This is
-essentially the admin account.
-
-This will manage basic character data but will not automatically apply rules
-or mechanics like PCGen or other character generator software.
-
-For the best results use Google Chrome with Javascript enabled.
-
 # Screenshots
 
-![Character Info](http://i.imgur.com/Ae4Dx9y.jpg)
-_Character Sheet_
+![](http://i.imgur.com/wCkRkAT.jpg)
+User view when logged in.  Shows your recently edited character sheets using local storage.  Sheets can also be found via their edit or view urls.
 
-![Health Armor Saves Etc](http://i.imgur.com/T4UkwSN.jpg)
-_Health Armor Saves and More_
+![](http://imgur.com/RwjbeiW.jpg)
+Character details and ability scores with point buy calculator.
 
-![Spell List and Notes](http://i.imgur.com/5ASSEw3.jpg)
-_Spell List and Notes_
+![](http://imgur.com/liiDVEO.jpg)
+Character classes, skills table, feats, and special abilities.
 
-![Compact View](http://i.imgur.com/eZHCMEu.jpg)
-_Super Compact View_
+![](http://imgur.com/5EfXyfE.jpg)
+Health, armor, saves, and resistance trackers.
 
-![Game Master View](http://i.imgur.com/28koRBq.jpg)
-_Game Master List View_
+![](http://imgur.com/yc4QUTj.jpg)
+Weapons, attacks, combat maneuvers, initiative, movement, experience and pool point trackers.
 
-![Game Master Compact View](http://i.imgur.com/0lVke0K.jpg)
-_Game Master Compact View_
+![](http://imgur.com/uAPW8UH.jpg)
+Gear and magic items.
 
-# Setup
+![](http://imgur.com/GQ2DYgG.jpg)
+Currency, weight tracking, and spell casting details.
 
-1. Set up your config.php variables.
+![](http://imgur.com/NSLHMUZ.jpg)
+Spell list with expanding slot for additional details.
 
-2. Upload all the files to your web server.
+![](http://imgur.com/wATIZJF.jpg)
+Exporting character sheet to json.
 
-3. Go to the url where you uploaded it.
+![](http://imgur.com/M648bW0.jpg)
+Expanded view for widescreen displays shows important stats on the left.
 
-4. Enter the info required and install.
+![](http://imgur.com/bUy93hO.jpg)
+Compact view of a character sheet.
 
-5. Make character sheets!
+![](http://imgur.com/hNlvpQh.jpg)
+Game master view for a specific campaign.
 
-# Change Log
+![](http://imgur.com/TTTwtyo.jpg)
+Admin view for campaign management.
 
-* v0.9.*
- * Released beta version
-
-# Resources
-
-* Milligram: https://milligram.github.io/
-* jQuery: https://jquery.com/
-* Tags: http://xoxco.com/projects/code/tagsinput/
