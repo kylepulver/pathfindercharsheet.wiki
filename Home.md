@@ -1,6 +1,6 @@
 # Screenshots
 
-![](http://i.imgur.com/wCkRkAT.jpg)
+![](http://i.imgur.com/wCkRkAT.jpg#)
 User view when logged in.  Shows your recently edited character sheets using local storage.  Sheets can also be found via their edit or view urls.
 
 ![](http://imgur.com/RwjbeiW.jpg)
