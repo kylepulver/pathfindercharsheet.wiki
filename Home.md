@@ -15,27 +15,27 @@ Health, armor, saves, and resistance trackers.
 ![](http://imgur.com/yc4QUTj.jpg#)
 Weapons, attacks, combat maneuvers, initiative, movement, experience and pool point trackers.
 
-![](http://imgur.com/uAPW8UH.jpg)
+![](http://imgur.com/uAPW8UH.jpg#)
 Gear and magic items.
 
-![](http://imgur.com/GQ2DYgG.jpg)
+![](http://imgur.com/GQ2DYgG.jpg#)
 Currency, weight tracking, and spell casting details.
 
-![](http://imgur.com/NSLHMUZ.jpg)
+![](http://imgur.com/NSLHMUZ.jpg#)
 Spell list with expanding slot for additional details.
 
-![](http://imgur.com/wATIZJF.jpg)
+![](http://imgur.com/wATIZJF.jpg#)
 Exporting character sheet to json.
 
-![](http://imgur.com/M648bW0.jpg)
+![](http://imgur.com/M648bW0.jpg#)
 Expanded view for widescreen displays shows important stats on the left.
 
-![](http://imgur.com/bUy93hO.jpg)
+![](http://imgur.com/bUy93hO.jpg#)
 Compact view of a character sheet.
 
-![](http://imgur.com/hNlvpQh.jpg)
+![](http://imgur.com/hNlvpQh.jpg#)
 Game master view for a specific campaign.
 
-![](http://imgur.com/TTTwtyo.jpg)
+![](http://imgur.com/TTTwtyo.jpg#)
 Admin view for campaign management.
 
